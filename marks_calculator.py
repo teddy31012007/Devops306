@@ -22,3 +22,4 @@ if all(0 <= m <= 100 for m in [m1, m2, m3, m4, m5]):
         print("Result: FAIL")
 else:
     print("Invalid marks! Enter marks between 0 and 100.")
+print("Thank you for using Student Marks Calculator!")
